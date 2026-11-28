@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- =========================================================================
+       SEO & OPEN GRAPH METADATA
+  ========================================================================== -->
+  <title>Anurag Jat — AI &amp; Backend Developer</title>
+  <meta name="description" content="Anurag Jat is a final-year B.Tech CSE (AI) student at Parul University building multi-agent AI systems, RAG applications, and full-stack web apps with Python, LangChain, and Django.">
+  <meta name="author" content="Anurag Jat">
+  <meta name="theme-color" content="#F4F2EA">
+
+  <meta property="og:title" content="Anurag Jat — AI &amp; Backend Developer">
+  <meta property="og:description" content="Final-year B.Tech CSE (AI) student building multi-agent AI systems, RAG applications, and scalable backends with Python, LangChain, and Django.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="YOUR_PORTFOLIO_URL">
+  <meta property="og:image" content="assets/prism.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Anurag Jat — AI &amp; Backend Developer">
+  <meta name="twitter:description" content="Open to internships and full-time roles in AI/ML or Backend Development.">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Editorial Typography: Playfair Display (bold + light italic serif) & Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Apply saved theme before first paint (light theme is default) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('portfolio-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {
+        // Ignore storage access errors in restricted contexts
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- =========================================================================
+       1. NAVBAR
+       Plain name on the left, uppercase links on the right, sticky with subtle
+       bottom border on scroll, plus a clean dark-mode toggle and mobile menu.
+  ========================================================================== -->
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="#hero" class="brand">Anurag Jat</a>
+
+      <div class="nav-right">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#dsa" class="nav-link">DSA</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to dark theme"
+          aria-pressed="false"
+          title="Toggle dark mode"
+        >
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="menu-bar" aria-hidden="true"></span>
+          <span class="menu-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="#dsa" class="mobile-nav-link">DSA</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =======================================================================
+         2. HERO (Two columns: intro on left, Quick Facts + Reach Me on right)
+    ======================================================================== -->
+    <section class="hero section" id="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1 class="hero-title" id="hero-heading">
+            <span class="hero-first">Anurag</span>
+            <span class="hero-last">Jat</span>
+          </h1>
+          <p class="hero-subtitle">AI &amp; Backend Developer</p>
+          <p class="hero-intro">
+            Final-year B.Tech CSE (AI) student at Parul University. I build multi-agent AI systems, RAG applications, and full-stack web apps with Python, LangChain, and Django. Open to internships and full-time roles.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-solid">View Projects</a>
+            <a href="https://github.com/anuragjat29" class="btn btn-outline" data-link="github" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="assets/Anurag_Jat_Resume.pdf" class="btn btn-outline" data-link="resume" download>Download Resume</a>
+          </div>
+        </div>
+
+        <aside class="hero-right" aria-label="Quick facts and contact directory">
+          <div class="fact-block">
+            <h2 class="table-label">Quick Facts</h2>
+            <dl class="editorial-table">
+              <div class="table-row">
+                <dt>Degree</dt>
+                <dd>B.Tech CSE (AI) · 2023–2027</dd>
+              </div>
+              <div class="table-row">
+                <dt>CGPA</dt>
+                <dd>7.8 / 10</dd>
+              </div>
+              <div class="table-row">
+                <dt>Focus</dt>
+                <dd>Agentic AI · RAG · Backend</dd>
+              </div>
+              <div class="table-row">
+                <dt>DSA</dt>
+                <dd>557+ LeetCode · Rating 1603</dd>
+              </div>
+              <div class="table-row">
+                <dt>Location</dt>
+                <dd>Dhar, MP · Vadodara, GJ</dd>
+              </div>
+              <div class="table-row">
+                <dt>Status</dt>
+                <dd class="status-value">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span>Open to internships &amp; full-time</span>
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="fact-block">
+            <h2 class="table-label">Reach Me</h2>
+            <dl class="editorial-table">
+              <div class="table-row">
+                <dt>Email</dt>
+                <dd><a href="mailto:anuragjaat1507@gmail.com" class="inline-link" data-link="email">anuragjaat1507@gmail.com</a></dd>
+              </div>
+              <div class="table-row">
+                <dt>LinkedIn</dt>
+                <dd><a href="https://linkedin.com/in/anurag-jat-835401382" class="inline-link" data-link="linkedin" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></dd>
+              </div>
+              <div class="table-row">
+                <dt>GitHub</dt>
+                <dd><a href="https://github.com/anuragjat29" class="inline-link" data-link="github" target="_blank" rel="noopener noreferrer">GitHub ↗</a></dd>
+              </div>
+              <div class="table-row">
+                <dt>LeetCode</dt>
+                <dd><a href="https://leetcode.com/u/Anuragjat/" class="inline-link" data-link="leetcode" target="_blank" rel="noopener noreferrer">LeetCode ↗</a></dd>
+              </div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         3. ABOUT (Two columns: section label on left, 2-paragraph bio on right)
+    ======================================================================== -->
+    <section class="section reveal" id="about" aria-labelledby="about-label">
+      <div class="container two-col-section">
+        <div class="col-label">
+          <h2 class="section-label" id="about-label">About</h2>
+        </div>
+        <div class="col-content about-text">
+          <p>
+            I am a final-year B.Tech Computer Science Engineering (AI) student at Parul University, Vadodara, originally from Dhar, Madhya Pradesh. My primary interest lies in designing agentic AI systems, retrieval-augmented generation workflows, and dependable backend services.
+          </p>
+          <p>
+            Alongside building applied Python, LangChain, Flask, and Django applications, I maintain a strong foundation in Data Structures and Algorithms—having solved 557+ problems on LeetCode—to write clean, well-structured, and scalable software.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4. PROJECTS (Large alternating editorial rows; hydrated by script.js)
+    ======================================================================== -->
+    <section class="section reveal" id="projects" aria-labelledby="projects-label">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-label" id="projects-label">Selected Projects</h2>
+        </div>
+
+        <div class="projects-list" id="projects-list">
+          <!-- Project 01: Prism -->
+          <article class="project-row" data-project-id="prism">
+            <div class="project-info">
+              <span class="project-num">01</span>
+              <h3 class="project-title">Prism: Multi-Agent Deep Research System</h3>
+              <p class="project-desc">Fault-tolerant multi-agent LLM pipeline that automates end-to-end deep web research.</p>
+              <ul class="tech-chips" aria-label="Technologies">
+                <li>Python</li>
+                <li>LangChain</li>
+                <li>Flask</li>
+                <li>Render</li>
+              </ul>
+              <ul class="project-bullets">
+                <li>7 coordinated agents: Router, Search, Ranking, Scraper, Summarizer, Writer, Critic</li>
+                <li>Structured JSON contracts between agents for reliable communication</li>
+                <li>Self-improving Critic loop with 0–10 scoring and up to 3 retry cycles</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://prism-iw67.onrender.com/" class="text-link" data-link="prismLive" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                <a href="https://github.com/anuragjat29" class="text-link" data-link="prismGithub" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+
+            <div class="project-frame" data-project-media>
+              <img src="assets/prism.png" alt="Screenshot of Prism Multi-Agent Deep Research System">
+              <div class="frame-placeholder" aria-hidden="true">
+                <span class="placeholder-num">01</span>
+                <span class="placeholder-name">Prism</span>
+                <span class="placeholder-caption">assets/prism.png</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: DocuMind (reversed on desktop) -->
+          <article class="project-row is-reversed" data-project-id="documind">
+            <div class="project-info">
+              <span class="project-num">02</span>
+              <h3 class="project-title">DocuMind: Multi-Document RAG Console</h3>
+              <p class="project-desc">Multi-document retrieval-augmented generation workspace with verifiable citations and diagnostics.</p>
+              <ul class="tech-chips" aria-label="Technologies">
+                <li>Python</li>
+                <li>Streamlit</li>
+                <li>ChromaDB</li>
+                <li>Mistral Embeddings</li>
+                <li>Gemini</li>
+              </ul>
+              <ul class="project-bullets">
+                <li>Answers over uploaded PDF, TXT, and Markdown files with source citations (file and page)</li>
+                <li>MMR retrieval with configurable chunking, Top-K, Fetch-K, and diversity</li>
+                <li>Automatic LLM fallback to Gemini on rate limits, plus a Retriever Lab to inspect search results and latency</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://documind--rag.streamlit.app/" class="text-link" data-link="documindLive" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                <a href="https://github.com/anuragjat29/DocuMind-Rag" class="text-link" data-link="documindGithub" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+
+            <div class="project-frame" data-project-media>
+              <img src="assets/documind.png" alt="Screenshot of DocuMind Multi-Document RAG Console">
+              <div class="frame-placeholder" aria-hidden="true">
+                <span class="placeholder-num">02</span>
+                <span class="placeholder-name">DocuMind</span>
+                <span class="placeholder-caption">assets/documind.png</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03: Click & Cart -->
+          <article class="project-row" data-project-id="clickcart">
+            <div class="project-info">
+              <span class="project-num">03</span>
+              <h3 class="project-title">Click &amp; Cart: E-Commerce Web Application</h3>
+              <p class="project-desc">Full-stack Django store with verified online payments and relational order management.</p>
+              <ul class="tech-chips" aria-label="Technologies">
+                <li>Python</li>
+                <li>Django</li>
+                <li>Bootstrap</li>
+                <li>SQLite</li>
+                <li>Razorpay</li>
+              </ul>
+              <ul class="project-bullets">
+                <li>Django authentication, catalog, cart, and checkout</li>
+                <li>Razorpay with server-side payment signature verification</li>
+                <li>Order tracking with per-user access control</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/anuragjat29/click-and-cart" class="text-link" data-link="clickcartLive" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                <a href="https://github.com/anuragjat29/click-and-cart" class="text-link" data-link="clickcartGithub" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+
+            <div class="project-frame" data-project-media>
+              <img src="assets/clickcart.png" alt="Screenshot of Click & Cart E-Commerce Web Application">
+              <div class="frame-placeholder" aria-hidden="true">
+                <span class="placeholder-num">03</span>
+                <span class="placeholder-name">Click &amp; Cart</span>
+                <span class="placeholder-caption">assets/clickcart.png</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         5. SKILLS (Grouped list with group label on left, dot-separated text on right)
+    ======================================================================== -->
+    <section class="section reveal" id="skills" aria-labelledby="skills-label">
+      <div class="container two-col-section">
+        <div class="col-label">
+          <h2 class="section-label" id="skills-label">Skills</h2>
+        </div>
+        <div class="col-content">
+          <dl class="skills-list">
+            <div class="skill-row">
+              <dt>Languages</dt>
+              <dd>Python · C++ · C · SQL · JavaScript</dd>
+            </div>
+            <div class="skill-row">
+              <dt>AI / ML</dt>
+              <dd>LangChain · LangGraph · RAG · ChromaDB · FAISS · Scikit-learn</dd>
+            </div>
+            <div class="skill-row">
+              <dt>Web / Backend</dt>
+              <dd>Django · Flask · Streamlit · REST APIs · SQLite</dd>
+            </div>
+            <div class="skill-row">
+              <dt>Core CS</dt>
+              <dd>DSA · OOP · DBMS · Machine Learning · Deep Learning</dd>
+            </div>
+            <div class="skill-row">
+              <dt>Tools</dt>
+              <dd>Git · GitHub · Postman · Render · Google Colab</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         6. DSA / CODING (Minimal stats row with serif numbers & count-up)
+    ======================================================================== -->
+    <section class="section reveal" id="dsa" aria-labelledby="dsa-label">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-label" id="dsa-label">DSA &amp; Competitive Coding</h2>
+        </div>
+
+        <div class="dsa-stats">
+          <div class="dsa-stat">
+            <span class="dsa-number" data-count-to="557">557</span>
+            <span class="dsa-caption">Problems solved</span>
+          </div>
+          <div class="dsa-stat">
+            <span class="dsa-number" data-count-to="1603">1603</span>
+            <span class="dsa-caption">Contest rating</span>
+          </div>
+          <div class="dsa-stat">
+            <span class="dsa-number">Top <span data-count-to="24">24</span>%</span>
+            <span class="dsa-caption">Globally ranked</span>
+          </div>
+          <div class="dsa-stat">
+            <span class="dsa-number" data-count-to="9">9</span>
+            <span class="dsa-caption">Badges earned</span>
+          </div>
+        </div>
+
+        <div class="dsa-footer">
+          <p class="dsa-breakdown">174 Easy · 316 Medium · 67 Hard</p>
+          <a href="https://leetcode.com/u/Anuragjat/" class="text-link" data-link="leetcode" target="_blank" rel="noopener noreferrer">LeetCode Profile ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         7. EDUCATION & CERTIFICATIONS (Simple two-column list with thin dividers)
+    ======================================================================== -->
+    <section class="section reveal" id="education" aria-labelledby="education-label">
+      <div class="container two-col-section">
+        <div class="col-label">
+          <h2 class="section-label" id="education-label">Education &amp; Certifications</h2>
+        </div>
+        <div class="col-content">
+          <ul class="edu-list">
+            <li class="edu-row">
+              <div class="edu-meta">2023–2027 · Degree</div>
+              <div class="edu-detail">
+                <strong>B.Tech CSE (AI), Parul University, Vadodara</strong>
+                <span>CGPA 7.8 / 10</span>
+              </div>
+            </li>
+            <li class="edu-row">
+              <div class="edu-meta">Training Badge</div>
+              <div class="edu-detail">
+                <strong>AWS Academy Graduate: Cloud Foundations</strong>
+                <span>AWS Academy · <a href="https://www.credly.com/badges/9b8b42e7-647a-4c09-8a44-3a29337e7706/public_url" class="inline-link" data-link="awsBadge" target="_blank" rel="noopener noreferrer">Verify Credential ↗</a></span>
+              </div>
+            </li>
+            <li class="edu-row">
+              <div class="edu-meta">Sep 2025 · Certification</div>
+              <div class="edu-detail">
+                <strong>Artificial Intelligence Fundamentals</strong>
+                <span>IBM SkillsBuild · <a href="https://www.credly.com/badges/1ee57110-c5a5-4312-8350-43308b28f74d/public_url" class="inline-link" data-link="ibmBadge" target="_blank" rel="noopener noreferrer">Verify Credential ↗</a></span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         8. CONTACT (Two columns: info & links on left, message form on right)
+    ======================================================================== -->
+    <section class="section reveal" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="section-label">Contact</p>
+          <h2 class="contact-heading" id="contact-heading">Let's work together.</h2>
+          <p class="contact-lead">I'm looking for an AI/ML or backend internship or full-time role and can start immediately.</p>
+
+          <div class="contact-email-row">
+            <a href="mailto:anuragjaat1507@gmail.com" class="contact-email" data-link="email">anuragjaat1507@gmail.com</a>
+            <button type="button" class="btn btn-outline btn-copy" id="copy-email-btn" aria-label="Copy email address">
+              <span id="copy-email-label">Copy email</span>
+            </button>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://linkedin.com/in/anurag-jat-835401382" class="text-link" data-link="linkedin" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/anuragjat29" class="text-link" data-link="github" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://leetcode.com/u/Anuragjat/" class="text-link" data-link="leetcode" target="_blank" rel="noopener noreferrer">LeetCode ↗</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="sender-name">Your Name</label>
+            <input type="text" id="sender-name" name="name" placeholder="Ravi Sharma" required autocomplete="name">
+          </div>
+
+          <div class="form-field">
+            <label for="sender-email">Email</label>
+            <input type="email" id="sender-email" name="email" placeholder="ravi@company.com" required autocomplete="email">
+          </div>
+
+          <div class="form-field">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="5" placeholder="I'd like to discuss a role / project..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-solid form-submit" id="form-submit-btn">Send Message &rarr;</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       9. FOOTER
+  ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Anurag Jat</p>
+      <a href="#top" class="footer-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- EmailJS Browser SDK (v4) for client-side contact form delivery -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
